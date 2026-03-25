@@ -1,0 +1,458 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xml:base='https://localhost:8080' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <BasicButtonObject />
+    <CollapsiblePane />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <ParameterAction />
+    <ParameterActionClearSelection />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+    <ZoneVisibilityControl />
+  </document-format-change-manifest>
+  <repository-location derived-from='http://localhost:9100/workbooks/TableauServerAdminInsights2024?rev=1.5' id='TableauServerAdminInsights2024' path='/workbooks' revision='1.5' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <style>
+    <style-rule element='title'>
+      <format attr='font-size' value='10' />
+    </style-rule>
+    <style-rule element='dash-title'>
+      <format attr='font-size' value='12' />
+    </style-rule>
+    <style-rule element='story-title'>
+      <format attr='font-size' value='12' />
+    </style-rule>
+    <style-rule element='tooltip'>
+      <format attr='font-size' value='8' />
+    </style-rule>
+    <style-rule element='all'>
+      <format attr='font-family' value='Arial' />
+      <format attr='color' value='#1b1b1b' />
+    </style-rule>
+    <style-rule element='animation'>
+      <format attr='animation-on' value='ao-off' />
+    </style-rule>
+  </style>
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column caption='Selected Item Hyperlink' datatype='string' name='[Parameter 1]' param-domain-type='any' role='measure' type='nominal' value='&quot;https://10ax.online.tableau.com/t/tilpulse/views/Superstore/Overview?\%3Aembed=y\#2&quot;'>
+        <calculation class='tableau' formula='&quot;https://10ax.online.tableau.com/t/tilpulse/views/Superstore/Overview?%3Aembed=y#2&quot;' />
+      </column>
+    </datasource>
+    <datasource caption='fake_admin_insights_site_content - MOCK_DATA' inline='true' name='federated.0cls7kv1te88cn13d41pq1xmxveg' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='fake_admin_insights_site_content - MOCK_DATA (1)' name='textscan.154uuos0h9110310szbao0fvsq05'>
+            <connection class='textscan' directory='Data/Downloads' filename='fake_admin_insights_site_content - MOCK_DATA (1).csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.154uuos0h9110310szbao0fvsq05' name='fake_admin_insights_site_content - MOCK_DATA (1).csv' table='[fake_admin_insights_site_content - MOCK_DATA (1)#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='id' ordinal='0' />
+            <column datatype='string' name='item_parent_project_name' ordinal='1' />
+            <column datatype='string' name='view_workbook_name' ordinal='2' />
+            <column datatype='string' name='item_hyperlink' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[fake_admin_insights_site_content - MOCK_DATA (1).csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[id]</local-name>
+            <parent-name>[fake_admin_insights_site_content - MOCK_DATA (1).csv]</parent-name>
+            <remote-alias>id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fake_admin_insights_site_content - MOCK_DATA (1).csv_D9ED38E0FE1C40A5B22BECE96AC8338D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>item_parent_project_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[item_parent_project_name]</local-name>
+            <parent-name>[fake_admin_insights_site_content - MOCK_DATA (1).csv]</parent-name>
+            <remote-alias>item_parent_project_name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fake_admin_insights_site_content - MOCK_DATA (1).csv_D9ED38E0FE1C40A5B22BECE96AC8338D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>view_workbook_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[view_workbook_name]</local-name>
+            <parent-name>[fake_admin_insights_site_content - MOCK_DATA (1).csv]</parent-name>
+            <remote-alias>view_workbook_name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fake_admin_insights_site_content - MOCK_DATA (1).csv_D9ED38E0FE1C40A5B22BECE96AC8338D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>item_hyperlink</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[item_hyperlink]</local-name>
+            <parent-name>[fake_admin_insights_site_content - MOCK_DATA (1).csv]</parent-name>
+            <remote-alias>item_hyperlink</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fake_admin_insights_site_content - MOCK_DATA (1).csv_D9ED38E0FE1C40A5B22BECE96AC8338D]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='fake_admin_insights_site_content - MOCK_DATA (1).csv' datatype='table' name='[__tableau_internal_object_id__].[fake_admin_insights_site_content - MOCK_DATA (1).csv_D9ED38E0FE1C40A5B22BECE96AC8338D]' role='measure' type='quantitative' />
+      <column caption='Id' datatype='integer' name='[id]' role='dimension' type='ordinal' />
+      <column caption='Item Hyperlink' datatype='string' name='[item_hyperlink]' role='dimension' type='nominal' />
+      <column caption='Item Parent Project Name' datatype='string' name='[item_parent_project_name]' role='dimension' type='nominal' />
+      <column caption='View Workbook Name' datatype='string' name='[view_workbook_name]' role='dimension' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='fake_admin_insights_site_content - MOCK_DATA (1).csv' id='fake_admin_insights_site_content - MOCK_DATA (1).csv_D9ED38E0FE1C40A5B22BECE96AC8338D'>
+            <properties context=''>
+              <relation connection='textscan.154uuos0h9110310szbao0fvsq05' name='fake_admin_insights_site_content - MOCK_DATA (1).csv' table='[fake_admin_insights_site_content - MOCK_DATA (1)#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='id' ordinal='0' />
+                  <column datatype='string' name='item_parent_project_name' ordinal='1' />
+                  <column datatype='string' name='view_workbook_name' ordinal='2' />
+                  <column datatype='string' name='item_hyperlink' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <edit-parameter-action caption='Select Item Hyperlink' name='[Action1_18D8A7062C4748DCBADADA55BD1BE24B]'>
+      <activation type='on-select' />
+      <source dashboard='Portal' type='sheet' />
+      <agg-type type='attr' />
+      <clear-option type='do-nothing' value='s:LROOT:' />
+      <params>
+        <param name='source-field' value='[federated.0cls7kv1te88cn13d41pq1xmxveg].[none:item_hyperlink:nk]' />
+        <param name='target-parameter' value='[Parameters].[Parameter 1]' />
+      </params>
+    </edit-parameter-action>
+  </actions>
+  <worksheets>
+    <worksheet name='Navigation Menu'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='15'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='fake_admin_insights_site_content - MOCK_DATA' name='federated.0cls7kv1te88cn13d41pq1xmxveg' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0cls7kv1te88cn13d41pq1xmxveg'>
+            <column caption='Id' datatype='integer' name='[id]' role='dimension' type='ordinal' />
+            <column caption='Item Hyperlink' datatype='string' name='[item_hyperlink]' role='dimension' type='nominal' />
+            <column-instance column='[id]' derivation='None' name='[none:id:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[item_hyperlink]' derivation='None' name='[none:item_hyperlink:nk]' pivot='key' type='nominal' />
+            <column-instance column='[view_workbook_name]' derivation='None' name='[none:view_workbook_name:nk]' pivot='key' type='nominal' />
+            <column caption='View Workbook Name' datatype='string' name='[view_workbook_name]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.0cls7kv1te88cn13d41pq1xmxveg].[none:id:ok]' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0cls7kv1te88cn13d41pq1xmxveg].[none:view_workbook_name:nk]' />
+              <lod column='[federated.0cls7kv1te88cn13d41pq1xmxveg].[none:item_hyperlink:nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold='true'>&lt;</run>
+                <run bold='true'>[federated.0cls7kv1te88cn13d41pq1xmxveg].[none:item_hyperlink:nk]</run>
+                <run bold='true'>&gt;</run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0cls7kv1te88cn13d41pq1xmxveg].[none:id:ok]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{F9C51387-3A79-4370-B55A-ED70E68DE2E2}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Portal'>
+      <style />
+      <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' preset-index='8' sizing-mode='fixed' />
+      <datasources>
+        <datasource name='Parameters' />
+      </datasources>
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Selected Item Hyperlink' datatype='string' name='[Parameter 1]' param-domain-type='any' role='measure' type='nominal' value='&quot;https://10ax.online.tableau.com/t/tilpulse/views/Superstore/Overview?\%3Aembed=y\#2&quot;'>
+          <calculation class='tableau' formula='&quot;https://10ax.online.tableau.com/t/tilpulse/views/Superstore/Overview?%3Aembed=y#2&quot;' />
+        </column>
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='10' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+          <zone h='100000' id='11' param='vert' type-v2='layout-flow' w='100000' x='0' y='0'>
+            <zone fixed-size='49' h='6333' id='6' is-fixed='true' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+              <zone fixed-size='67' h='5445' id='12' is-fixed='true' type-v2='empty' w='4688' x='250' y='444'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone custom-title='true' h='5445' id='14' mode='type_in' param='[Parameters].[Parameter 1]' type-v2='paramctrl' w='94812' x='4938' y='444'>
+                <formatted-text>
+                  <run fontalignment='1'>Selected Item Hyperlink</run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#e6e6e6' />
+              </zone-style>
+            </zone>
+            <zone forceUpdate='' h='93667' id='13' param='&lt;[Parameters].[Parameter 1]&gt;' type-v2='web' w='100000' x='0' y='6333'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='0' />
+              </zone-style>
+            </zone>
+          </zone>
+        </zone>
+        <zone h='32750' hidden-by-user='true' id='7' param='horz' type-v2='layout-flow' w='33300' x='6000' y='7625'>
+          <zone h='32500' hidden-by-user='true' id='8' name='Navigation Menu' w='33100' x='6100' y='7750'>
+            <layout-cache cell-count-w='1' non-cell-size-w='1' type-h='cell' type-w='cell' />
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#d4d4d4' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#ffffff' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='9' type-v2='dashboard-object' w='2400' x='3000' y='2250'>
+          <button action='' active-visual-state-index='1'>
+            <toggle-action>tabdoc:toggle-button-click-action window-id=&quot;{46D5F7C8-3849-4859-985C-5E392283AA08}&quot; zone-id=&quot;9&quot; zone-ids=[7]</toggle-action>
+            <button-visual-state />
+            <button-visual-state />
+          </button>
+        </zone>
+      </zones>
+      <simple-id uuid='{EBA87EB9-1106-44C2-A00B-656BA70F8B1F}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Navigation Menu'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0cls7kv1te88cn13d41pq1xmxveg].[none:id:ok]</field>
+            <field>[federated.0cls7kv1te88cn13d41pq1xmxveg].[none:item_hyperlink:nk]</field>
+            <field>[federated.0cls7kv1te88cn13d41pq1xmxveg].[none:item_parent_project_name:nk]</field>
+            <field>[federated.0cls7kv1te88cn13d41pq1xmxveg].[none:view_workbook_name:nk]</field>
+          </color-one-way>
+        </highlight>
+        <default-map-tool-selection tool='2' />
+      </viewpoint>
+      <simple-id uuid='{ABC76698-6F45-4A9E-87F4-42233AFCDD34}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Portal'>
+      <viewpoints>
+        <viewpoint name='Navigation Menu'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{46D5F7C8-3849-4859-985C-5E392283AA08}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Navigation Menu' width='192'>
+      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
+      AVmm8PzHwB36AAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Portal' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAHZUlEQVR4nO3YS28b1xmH8WeGMyOKF/EqirpLtuxCSuzAbdzLpii6sr9kV133GxQNigIN
+      5Da10Ti2ZEeiLhQlypQoUheKM5zpwkCRIDvXrmy8/9/yADw8A7wPDzhOkiQJIkZ5AK1W66bP
+      IXIj3Js+gMhNUgBimgIQ0xSAmOa9y4eePn3KkydPfrI+NzfH48ePaWw3mJ6d4ai9RyopUK3l
+      8VyH2PVIOTG7r59zOcqRpBxGF8cUakvUygXGxgIAXNdlMBgQBD5hFLO9+ZyFn90jlcSQjAiC
+      NM1Wk+lajTCGvZ1tqpkAKnNkUsAowgsCHMBxXEbRNaQCouH12z3DCDfl8erpE6aWF9k+GHC7
+      HHHiTzNXCPB9Dy7f0LhIM1vOQBwRBCl2d9vMz0/T652RTmcIAv/tg8cjwsThaO8Vuwddpmbm
+      uL00SwJEYYTrJLiezygaEccjOm861GrVH62lwi7/3GjjJ5fUF9eYruYYRSGu5xOFIUHgc9o9
+      I5sZx/PfPtvo6pT1py8IxguU8gHp/CQXnX28XIWT/e+59+vfQjhgLAgYhiGO47Kzs8XKyl2u
+      r4f4nsvWXpM7y0vEcYzjQKOxQxIPOHnTZWpxlfl68Z0G61PhJEmSvO+3QH/76itCxyUKO/S3
+      z8ndmqJ3FVMpl7lTCnh1mvDLh/fY/O4b4tCnc7BJY6/LyherBOkyc+mI5ukxOycO9dI4w4NN
+      Lsu3KKZh/+W33Hn4exickIRDto/PqWYTrtod+rkiWT/L+OiUbqfH6oMvqa894PXXf2E0GOBl
+      PXZOXfLuJeVCln7rGGfuLsGwRyHusn4Ey/Ui9YkiSbfBv8/GKOUdjje3mFlewM1WyWc89p5/
+      zVmSZ2VlnuZ2g7HcJOl8nsXqGJ2zIaVgSJip8o8XOyzXi5w1t6iWcvT8CoeNJku3FwhSI8YG
+      bQ6uM7w5bLOw8jnZTMzvfvMr/vTHP+DP3uOy+YLJUo6eX2V0fk55vkJj/RnpcoUwcVj77C5Z
+      J2KsMMnO95tkS9OsLk3yr29f0treYKI8RaPZplirk3MhWykT9g45ah0zdMdZWF4kjkP6zV2q
+      0zOcXAYk10c46RKr80VKc58zXc2919n42LxTAM+ePWN9ff0n6/Pz8zx69IhW6xCA/vkJ7e9e
+      clFZYGkyS5LycEYu5fIEk5OTtA5bnBw1cdw0/Ys++doceT/GjyO2Wx3qcwukU3DRaUFxmmwK
+      jls75Ms1olFMv98HJyAedMhly8SBTxTGjK56BIHHSfeKW2trXB3vE0YJ3YvB2z29hMHJMbnq
+      JM3TKwpOjO9HfLPRYH52gXGGAJzHAYGXIr46JUkXuX97iteHA7yrQ456EVOlPP0woZIf4+T0
+      lJn5FbY2XzBZq9JuHdA+v/zvfp7vEUyU2W/sUihVYXRB2vdIl+rsvd6gWF+kMj6isXfIymf3
+      OdzdwYmu8HyPTH2Fs9Y2hVKR9v4Olak63TenZGoLlLMpSsUJWs1dDtoXZP2QcBgyu/pzes0N
+      Dttd8rUZKpk0sQv7Wy8olac57vapViboD0b84t4a0fUVf/7r33lw/w5J6PB84zVffPmQSiH7
+      v0/ZR+yD3AA/FEchpHxc54N9xXsThiG+73+0+31IcThgiE/aT930Uf6vPsh/gB9yvU9jAID3
+      PqyfyvADuH6a9E0f4gZ88BtA5GOm16BimpMkSXJ9fX3T5xC5Ed7R4T6uq4tAbHLOz3tJNpu/
+      6XOI3Aj99ItpCkBMUwBimgIQ0xSAmKYAxDQFIKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQF
+      IKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQFIKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQF
+      IKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQFIKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQF
+      IKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQFIKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQF
+      IKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQFIKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQF
+      IKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQFIKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQF
+      IKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQFIKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQF
+      IKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQFIKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQF
+      IKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQFIKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQF
+      IKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQFIKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQF
+      IKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQFIKYpADFNAYhpCkBMUwBimgIQ0xSAmKYAxDQF
+      IKYpADHtP9sbMvPYoTA7AAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
